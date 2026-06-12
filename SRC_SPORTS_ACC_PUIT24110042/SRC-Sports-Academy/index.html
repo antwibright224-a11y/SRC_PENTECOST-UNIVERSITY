@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SRC Sports Academy - Premier sports development platform for football, rugby, basketball, and more">
+    <title>SRC Sports Academy - Excellence in Sports</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 aria-label="SRC Sports Academy">🏆 SRC Sports</h1>
+            </div>
+            
+            <button class="hamburger-menu" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="about.html" role="menuitem">About</a></li>
+                <li><a href="new-activities.html" role="menuitem">New Activities</a></li>
+                <li><a href="events.html" role="menuitem">Events</a></li>
+                <li><a href="blog.html" role="menuitem">Blog</a></li>
+                <li><a href="register.html" role="menuitem">Register</a></li>
+                <li><a href="book.html" class="cta-button" role="menuitem">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-video-wrap" aria-hidden="true">
+            <video class="hero-video" autoplay muted loop playsinline preload="auto">
+                <source src="Image/back.mp4" type="video/mp4">
+                Your browser does not support the background video.
+            </video>
+        </div>
+
+        <div class="hero-overlay"></div>
+        <canvas class="hero-3d-canvas" id="hero3dCanvas" aria-hidden="true"></canvas>
+        <div class="hero-shapes" aria-hidden="true">
+            <span class="hero-shape shape-1"></span>
+            <span class="hero-shape shape-2"></span>
+            <span class="hero-shape shape-3"></span>
+            <span class="hero-shape shape-4"></span>
+        </div>
+        
+        <div class="hero-content">
+            <h2 id="hero-title" class="hero-title">Welcome to SRC Sports Academy</h2>
+            <p class="hero-subtitle">Excellence in Sports Development & Community Engagement</p>
+            <div class="hero-search">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search sports, programs..." 
+                    aria-label="Search sports programs"
+                    class="search-box"
+                >
+                <button class="search-btn" aria-label="Search">🔍</button>
+            </div>
+            <a href="book.html" class="cta-primary" tabindex="0">Start Booking Today</a>
+        </div>
+
+        <!-- Visitor Counter -->
+        <div class="visitor-counter" aria-label="Page visit counter">
+            👥 Visitors: <span id="visitorCount">0</span>
+        </div>
+    </section>
+
+    <!-- Sports Programs Section -->
+    <section class="sports-programs" aria-labelledby="sports-title">
+        <div class="container">
+            <h2 id="sports-title">Our Sports Programs</h2>
+            <p class="section-subtitle">11 Professional Sports Programs Available</p>
+
+            <div class="sports-grid">
+                <!-- Existing Sports -->
+                <div class="sport-card football-card" tabindex="0">
+                    <div class="sport-icon">⚽</div>
+                    <h3>Football</h3>
+                    <p>Professional football training and competitive league matches</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <div class="sport-card rugby-card" tabindex="0">
+                    <div class="sport-icon">🏉</div>
+                    <h3>Rugby</h3>
+                    <p>High-intensity rugby training with certified coaches</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <div class="sport-card ballet-card" tabindex="0">
+                    <div class="sport-icon">🎭</div>
+                    <h3>Ballet</h3>
+                    <p>Classical ballet training for all skill levels</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <div class="sport-card table-tennis-card" tabindex="0">
+                    <div class="sport-icon">🏓</div>
+                    <h3>Table Tennis</h3>
+                    <p>Competitive table tennis coaching and tournaments</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <div class="sport-card handball-card" tabindex="0">
+                    <div class="sport-icon">🤾</div>
+                    <h3>Handball</h3>
+                    <p>Strategic handball training for team development</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <div class="sport-card gymnastics-card" tabindex="0">
+                    <div class="sport-icon">🤸</div>
+                    <h3>Gymnastics</h3>
+                    <p>Artistic and rhythmic gymnastics for all ages</p>
+                    <a href="book.html" class="card-link">Book Session</a>
+                </div>
+
+                <!-- New Sports -->
+                <div class="sport-card wrestling-card new-sport" tabindex="0">
+                    <div class="sport-icon">🤼</div>
+                    <h3>Wrestling</h3>
+                    <p>Olympic-style wrestling training - NEW!</p>
+                    <a href="new-activities.html" class="card-link">Learn More</a>
+                </div>
+
+                <div class="sport-card taekwondo-card new-sport" tabindex="0">
+                    <div class="sport-icon">🥋</div>
+                    <h3>Taekwondo</h3>
+                    <p>Martial arts discipline and self-defense - NEW!</p>
+                    <a href="new-activities.html" class="card-link">Learn More</a>
+                </div>
+
+                <div class="sport-card judo-card new-sport" tabindex="0">
+                    <div class="sport-icon">🥊</div>
+                    <h3>Judo</h3>
+                    <p>Martial arts training and competitive judo - NEW!</p>
+                    <a href="new-activities.html" class="card-link">Learn More</a>
+                </div>
+
+                <div class="sport-card volleyball-card new-sport" tabindex="0">
+                    <div class="sport-icon">🏐</div>
+                    <h3>Volleyball</h3>
+                    <p>Team-based volleyball coaching - NEW!</p>
+                    <a href="new-activities.html" class="card-link">Learn More</a>
+                </div>
+
+                <div class="sport-card elite-program-card highlight-card" tabindex="0">
+                    <div class="sport-icon">⭐</div>
+                    <h3>Elite Program</h3>
+                    <p>Advanced training for competitive athletes</p>
+                    <a href="register.html" class="card-link">Join Elite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights" aria-labelledby="highlights-title">
+        <div class="container">
+            <h2 id="highlights-title">Why Choose SRC Sports Academy?</h2>
+            
+            <div class="highlights-grid">
+                <div class="highlight-item">
+                    <div class="highlight-icon">🎯</div>
+                    <h3>Professional Coaching</h3>
+                    <p>Certified trainers with international experience</p>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon">🌟</div>
+                    <h3>State-of-the-Art Facilities</h3>
+                    <p>Modern equipment and training grounds</p>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon">👥</div>
+                    <h3>Community Engagement</h3>
+                    <p>Building stronger communities through sports</p>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon">🏆</div>
+                    <h3>Championship Records</h3>
+                    <p>Proven track record of athletic excellence</p>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon">💰</div>
+                    <h3>Affordable Programs</h3>
+                    <p>Accessible pricing for all community members</p>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon">📱</div>
+                    <h3>Digital Innovation</h3>
+                    <p>Online booking, tracking, and real-time updates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section class="featured-events" aria-labelledby="events-title">
+        <div class="container">
+            <h2 id="events-title">Upcoming Events</h2>
+            <p class="section-subtitle">Mark your calendars for exciting competitions</p>
+
+            <div class="events-preview">
+                <div class="event-card event-football">
+                    <div class="event-date">
+                        <span class="month">JUN</span>
+                        <span class="day">15</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Football Championship Final</h3>
+                        <p>🏆 | 14:00 | Main Stadium</p>
+                    </div>
+                </div>
+
+                <div class="event-card event-training">
+                    <div class="event-date">
+                        <span class="month">JUN</span>
+                        <span class="day">22</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>New Sports Exhibition</h3>
+                        <p>🎪 | 10:00 | Sports Center</p>
+                    </div>
+                </div>
+
+                <div class="event-card event-inter-university">
+                    <div class="event-date">
+                        <span class="month">JUL</span>
+                        <span class="day">05</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Inter-university Relay Race</h3>
+                        <p>🏃 | 08:00 | Athletics Track</p>
+                    </div>
+                </div>
+
+                <div class="event-card event-gymnastics">
+                    <div class="event-date">
+                        <span class="month">JUL</span>
+                        <span class="day">20</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Gymnastics Showcase</h3>
+                        <p>🤸 | 16:00 | Gymnasium</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="events.html" class="cta-secondary">View All Events</a>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="container">
+            <h2 id="newsletter-title">Stay Updated</h2>
+            <p>Subscribe to our newsletter for latest news and updates</p>
+            
+            <form class="newsletter-form" onsubmit="handleNewsletterSubscription(event)" aria-label="Newsletter subscription form">
+                <input 
+                    type="email" 
+                    placeholder="Enter your email" 
+                    required 
+                    aria-label="Email address for newsletter"
+                    class="newsletter-input"
+                >
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+            <p class="form-message" id="formMessage"></p>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-section" aria-labelledby="social-title">
+        <div class="container">
+            <h2 id="social-title">Follow Us</h2>
+            <div class="social-links">
+                <a href="https://twitter.com" aria-label="Follow us on Twitter" title="Twitter">𝕏</a>
+                <a href="https://facebook.com" aria-label="Follow us on Facebook" title="Facebook">f</a>
+                <a href="https://instagram.com" aria-label="Follow us on Instagram" title="Instagram">📷</a>
+                <a href="https://youtube.com" aria-label="Subscribe on YouTube" title="YouTube">▶️</a>
+                <a href="https://linkedin.com" aria-label="Connect on LinkedIn" title="LinkedIn">in</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SRC Sports Academy</h4>
+                    <p>Promoting excellence in sports and community development across the university and beyond.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="new-activities.html">New Activities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="book.html">Book Now</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Sports</h4>
+                    <ul>
+                        <li><a href="#football">Football</a></li>
+                        <li><a href="#rugby">Rugby</a></li>
+                        <li><a href="#wrestling">Wrestling</a></li>
+                        <li><a href="#taekwondo">Taekwondo</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 antwibright224@gmail.com</p>
+                    <p>📞 +233 24 875 1590</p>
+                    <p>📍 Pentecost University Sports Complex</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SRC Sports Academy. All Rights Reserved.</p>
+                <p>Designed with ❤️ for sports excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog - Latest news, updates and stories from SRC Sports Academy">
+    <title>Blog - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 aria-label="SRC Sports Academy">🏆 SRC Sports</h1>
+            </div>
+            
+            <button class="hamburger-menu" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="about.html" role="menuitem">About</a></li>
+                <li><a href="new-activities.html" role="menuitem">New Activities</a></li>
+                <li><a href="events.html" role="menuitem">Events</a></li>
+                <li><a href="blog.html" role="menuitem">Blog</a></li>
+                <li><a href="register.html" role="menuitem">Register</a></li>
+                <li><a href="book.html" class="cta-button" role="menuitem">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header blog-page">
+        <div class="container">
+            <h1>Blog & News</h1>
+            <p>Latest updates, stories, and insights from SRC Sports Academy</p>
+        </div>
+    </section>
+
+    <!-- Blog Search Section -->
+    <section class="blog-search-section">
+        <div class="container">
+            <div class="blog-search-bar">
+                <input 
+                    type="text" 
+                    id="blogSearch" 
+                    placeholder="Search articles..." 
+                    aria-label="Search blog articles"
+                    class="search-box"
+                >
+                <button class="search-btn" aria-label="Search">🔍</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="blog-section" aria-labelledby="blog-title">
+        <div class="container">
+            <h2 id="blog-title">Featured Articles</h2>
+
+            <div class="blog-grid">
+                <!-- Featured Post 1 -->
+                <article class="blog-card featured" data-category="news">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--news">🏆</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 June 10, 2026</span>
+                            <span class="blog-category">News</span>
+                            <span class="blog-author">By Admin</span>
+                        </div>
+                        <h3>SRC Sports Academy Launches Four New Sports Programs</h3>
+                        <p class="blog-excerpt">
+                            Exciting news! This summer, we're launching Wrestling, Taekwondo, Judo, and Volleyball programs to expand our sports offerings. These new additions are designed to reach new audiences and provide diverse athletic opportunities for all skill levels. Our state-of-the-art facilities and experienced coaches are ready to welcome athletes in these exciting disciplines.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-card" data-category="coaching">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--coaching">👨‍🏫</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 June 5, 2026</span>
+                            <span class="blog-category">Coaching Tips</span>
+                            <span class="blog-author">By Coach Agyeman</span>
+                        </div>
+                        <h3>5 Essential Football Training Techniques for Beginners</h3>
+                        <p class="blog-excerpt">
+                            Our head football coach shares five fundamental techniques every beginner should master. From ball control to passing accuracy, these tips will accelerate your development as a footballer. Learn the basics that professional players use daily to stay sharp and competitive.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-card" data-category="achievement">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--achievement">🥇</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 May 28, 2026</span>
+                            <span class="blog-category">Achievement</span>
+                            <span class="blog-author">By Media Team</span>
+                        </div>
+                        <h3>Our Volleyball Team Wins Inter-University Championship</h3>
+                        <p class="blog-excerpt">
+                            Congratulations to our elite volleyball team for clinching the Inter-University Championship title! After weeks of intense training and competition, our athletes demonstrated exceptional teamwork, skill, and determination. This victory marks another milestone in SRC Sports Academy's growing legacy of excellence.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-card" data-category="wellness">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--wellness">🥗</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 May 20, 2026</span>
+                            <span class="blog-category">Wellness</span>
+                            <span class="blog-author">By Dr. Nutrition Team</span>
+                        </div>
+                        <h3>Sports Nutrition Guide: Fueling Your Athletic Performance</h3>
+                        <p class="blog-excerpt">
+                            Learn what elite athletes eat to maintain peak performance. This comprehensive guide covers pre-training meals, post-workout recovery nutrition, hydration strategies, and supplement recommendations. Proper nutrition is just as important as training for optimal athletic development.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-card" data-category="community">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--community">🤝</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 May 15, 2026</span>
+                            <span class="blog-category">Community</span>
+                            <span class="blog-author">By Outreach Team</span>
+                        </div>
+                        <h3>Community Outreach Program: Bringing Sports to Local Schools</h3>
+                        <p class="blog-excerpt">
+                            SRC Sports Academy is proud to announce our expanded community outreach program. We're bringing sports training and facilities to local schools, giving underprivileged youth access to quality athletic development opportunities. Join us in building a healthier, more active community!
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-card" data-category="events">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--events">🎪</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 May 8, 2026</span>
+                            <span class="blog-category">Events</span>
+                            <span class="blog-author">By Events Team</span>
+                        </div>
+                        <h3>Mark Your Calendar: June Events at SRC Sports Academy</h3>
+                        <p class="blog-excerpt">
+                            June is packed with exciting events! From our Football Championship Final to the New Sports Exhibition and training camps, there's something for everyone. Early bird registrations are now open with special discounts for students and families. Don't miss out on the action!
+                        </p>
+                        <div class="blog-actions">
+                            <a href="events.html" class="read-more">View All Events →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 7 -->
+                <article class="blog-card" data-category="coaching">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--taekwondo">🥋</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 April 30, 2026</span>
+                            <span class="blog-category">Coaching Tips</span>
+                            <span class="blog-author">By Dr. Abena Owusu</span>
+                        </div>
+                        <h3>Introduction to Taekwondo: Discipline, Focus, and Excellence</h3>
+                        <p class="blog-excerpt">
+                            Discover the ancient martial art of Taekwondo through our comprehensive guide. Learn about its history, philosophy, physical benefits, and the journey from white belt to black belt. Our expert instructors explain why Taekwondo is perfect for developing character and physical fitness.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="new-activities.html" class="read-more">Learn More About Taekwondo →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Post 8 -->
+                <article class="blog-card" data-category="success-stories">
+                    <div class="blog-image">
+                        <div class="blog-image blog-image--success">⭐</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 April 20, 2026</span>
+                            <span class="blog-category">Success Stories</span>
+                            <span class="blog-author">By Media Team</span>
+                        </div>
+                        <h3>Athlete Spotlight: How Kofi Went from Beginner to Champion</h3>
+                        <p class="blog-excerpt">
+                            Meet Kofi, one of our most inspiring athletes. Two years ago, he walked into SRC Sports Academy with zero sports experience. Today, he's a national rugby champion! Read about his transformation journey, the challenges he overcame, and the lessons that shaped his athletic career.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="#" class="read-more">Read Full Story →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscribe Section -->
+    <section class="newsletter-section blog-newsletter-section">
+        <div class="container">
+            <h2>Stay Updated with Our Blog</h2>
+            <p>Subscribe to receive the latest articles, tips, and news directly in your inbox</p>
+            
+            <form class="newsletter-form" onsubmit="handleNewsletterSubscription(event)" aria-label="Blog newsletter subscription">
+                <input 
+                    type="email" 
+                    placeholder="Enter your email" 
+                    required 
+                    aria-label="Email address"
+                    class="newsletter-input"
+                >
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Comments Section Example -->
+    <section class="comments-section">
+        <div class="container">
+            <h2>Share Your Thoughts</h2>
+            <p>Have feedback or want to contribute? Leave a comment below!</p>
+
+            <form class="comment-form" onsubmit="handleComment(event)" aria-label="Comment form">
+                <div class="form-group">
+                    <label for="commentName">Your Name</label>
+                    <input type="text" id="commentName" required aria-label="Your name" class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="commentEmail">Email (not published)</label>
+                    <input type="email" id="commentEmail" required aria-label="Your email" class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="commentText">Comment</label>
+                    <textarea id="commentText" rows="5" required aria-label="Your comment" class="form-input"></textarea>
+                </div>
+
+                <button type="submit" class="cta-primary">Post Comment</button>
+            </form>
+
+            <div id="commentsDisplay" class="comments-display"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SRC Sports Academy</h4>
+                    <p>Promoting excellence in sports and community development across the university and beyond.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="new-activities.html">New Activities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 antwibright224@gmail.com</p>
+                    <p>📞 +233 24 875 1590</p>
+                    <p>📍 University Sports Complex</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://twitter.com" aria-label="Twitter">𝕏</a>
+                        <a href="https://facebook.com" aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SRC Sports Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

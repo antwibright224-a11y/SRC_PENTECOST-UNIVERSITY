@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book Online - Reserve your training sessions at SRC Sports Academy">
+    <title>Book Online - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 aria-label="SRC Sports Academy">🏆 SRC Sports</h1>
+            </div>
+            
+            <button class="hamburger-menu" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="about.html" role="menuitem">About</a></li>
+                <li><a href="new-activities.html" role="menuitem">New Activities</a></li>
+                <li><a href="events.html" role="menuitem">Events</a></li>
+                <li><a href="blog.html" role="menuitem">Blog</a></li>
+                <li><a href="register.html" role="menuitem">Register</a></li>
+                <li><a href="book.html" class="cta-button" role="menuitem">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header book-page">
+        <div class="container">
+            <h1>Book Your Training Sessions</h1>
+            <p>Reserve your spot for professional sports training</p>
+        </div>
+    </section>
+
+    <!-- Booking Content -->
+    <section class="booking-section" aria-labelledby="booking-title">
+        <div class="container">
+            <h2 id="booking-title">Online Booking System</h2>
+            <p class="section-subtitle">Select your preferred sport, date, and time</p>
+
+            <div class="booking-wrapper">
+                <!-- Booking Form -->
+                <div class="booking-form-section">
+                    <form id="bookingForm" onsubmit="handleBooking(event)" aria-label="Booking form">
+                        <!-- Sports Selection -->
+                        <fieldset>
+                            <legend>Select Sport</legend>
+                            <div class="sport-select-grid">
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-football" name="sport" value="football" required aria-required="true">
+                                    <label for="sport-football">⚽ Football</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-rugby" name="sport" value="rugby">
+                                    <label for="sport-rugby">🏉 Rugby</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-ballet" name="sport" value="ballet">
+                                    <label for="sport-ballet">🎭 Ballet</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-tabletennis" name="sport" value="tabletennis">
+                                    <label for="sport-tabletennis">🏓 Table Tennis</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-handball" name="sport" value="handball">
+                                    <label for="sport-handball">🤾 Handball</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-gymnastics" name="sport" value="gymnastics">
+                                    <label for="sport-gymnastics">🤸 Gymnastics</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-wrestling" name="sport" value="wrestling">
+                                    <label for="sport-wrestling">🤼 Wrestling</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-taekwondo" name="sport" value="taekwondo">
+                                    <label for="sport-taekwondo">🥋 Taekwondo</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-judo" name="sport" value="judo">
+                                    <label for="sport-judo">🥊 Judo</label>
+                                </div>
+                                <div class="sport-select-item">
+                                    <input type="radio" id="sport-volleyball" name="sport" value="volleyball">
+                                    <label for="sport-volleyball">🏐 Volleyball</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Session Type -->
+                        <fieldset>
+                            <legend>Session Type</legend>
+                            <div class="session-type-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="session-single" name="sessionType" value="single" required aria-required="true">
+                                    <label for="session-single">Single Session</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="session-weekly" name="sessionType" value="weekly">
+                                    <label for="session-weekly">Weekly (4 Sessions/Month)</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="session-membership" name="sessionType" value="membership">
+                                    <label for="session-membership">Monthly Membership (Unlimited)</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Date & Time -->
+                        <fieldset>
+                            <legend>Select Date & Time</legend>
+
+                            <div class="form-group">
+                                <label for="bookingDate">Preferred Date *</label>
+                                <input 
+                                    type="date" 
+                                    id="bookingDate" 
+                                    name="bookingDate" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="date-error"
+                                    class="form-input"
+                                >
+                                <span id="date-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookingTime">Preferred Time *</label>
+                                <select 
+                                    id="bookingTime" 
+                                    name="bookingTime" 
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                    <option value="">Select Time</option>
+                                    <option value="06:00">06:00 AM - Early Morning</option>
+                                    <option value="08:00">08:00 AM - Morning</option>
+                                    <option value="10:00">10:00 AM - Mid-Morning</option>
+                                    <option value="14:00">02:00 PM - Afternoon</option>
+                                    <option value="16:00">04:00 PM - Late Afternoon</option>
+                                    <option value="18:00">06:00 PM - Evening</option>
+                                    <option value="19:00">07:00 PM - Late Evening</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sessionDuration">Session Duration *</label>
+                                <select 
+                                    id="sessionDuration" 
+                                    name="sessionDuration" 
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                    onchange="calculatePrice()"
+                                >
+                                    <option value="">Select Duration</option>
+                                    <option value="30">30 Minutes - GH₵25</option>
+                                    <option value="60">1 Hour - GH₵45</option>
+                                    <option value="90">1.5 Hours - GH₵60</option>
+                                    <option value="120">2 Hours - GH₵80</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- Participants -->
+                        <fieldset>
+                            <legend>Participants</legend>
+
+                            <div class="form-group">
+                                <label for="numParticipants">Number of Participants *</label>
+                                <input 
+                                    type="number" 
+                                    id="numParticipants" 
+                                    name="numParticipants" 
+                                    min="1" 
+                                    max="20" 
+                                    value="1"
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                    onchange="calculatePrice()"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="skillLevel">Participant Skill Level *</label>
+                                <select 
+                                    id="skillLevel" 
+                                    name="skillLevel" 
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                    <option value="">Select Level</option>
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                    <option value="competitive">Competitive</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- Personal Information -->
+                        <fieldset>
+                            <legend>Your Information</legend>
+
+                            <div class="form-group">
+                                <label for="bookerName">Full Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="bookerName" 
+                                    name="bookerName" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="name-error"
+                                    class="form-input"
+                                >
+                                <span id="name-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookerEmail">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="bookerEmail" 
+                                    name="bookerEmail" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="email-error"
+                                    class="form-input"
+                                >
+                                <span id="email-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookerPhone">Phone Number *</label>
+                                <input 
+                                    type="tel" 
+                                    id="bookerPhone" 
+                                    name="bookerPhone" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="phone-error"
+                                    class="form-input"
+                                >
+                                <span id="phone-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="specialRequests">Special Requests (Optional)</label>
+                                <textarea 
+                                    id="specialRequests" 
+                                    name="specialRequests"
+                                    rows="3"
+                                    class="form-input"
+                                    placeholder="Any specific needs or requests?"
+                                ></textarea>
+                            </div>
+                        </fieldset>
+
+                        <!-- CAPTCHA -->
+                        <fieldset>
+                            <legend>Security Verification</legend>
+                            <div class="captcha-section" role="group" aria-label="CAPTCHA verification">
+                                <div id="bookingCaptchaDisplay" class="captcha-display" role="img" aria-label="CAPTCHA puzzle"></div>
+                                <div class="captcha-input-group">
+                                    <label for="bookingCaptchaAnswer">Enter the number shown above: *</label>
+                                    <input 
+                                        type="text" 
+                                        id="bookingCaptchaAnswer" 
+                                        name="bookingCaptchaAnswer" 
+                                        required
+                                        aria-required="true"
+                                        aria-describedby="captcha-error"
+                                        class="form-input"
+                                        placeholder="0"
+                                    >
+                                    <span id="captcha-error" class="error-message" role="alert"></span>
+                                </div>
+                                <button type="button" id="refreshBookingCaptcha" class="secondary-btn" aria-label="Refresh CAPTCHA">🔄 New CAPTCHA</button>
+                            </div>
+                        </fieldset>
+
+                        <!-- Terms -->
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="bookingTerms" name="bookingTerms" required aria-required="true">
+                            <label for="bookingTerms">I agree to the booking terms and conditions *</label>
+                        </div>
+
+                        <!-- Submit -->
+                        <div class="form-actions">
+                            <button type="submit" class="cta-primary" aria-label="Complete booking">
+                                Complete Booking
+                            </button>
+                            <button type="reset" class="secondary-btn" aria-label="Clear form">Reset</button>
+                        </div>
+                    </form>
+
+                    <p id="bookingMessage" class="form-message"></p>
+                </div>
+
+                <!-- Pricing & Summary -->
+                <div class="booking-summary-section">
+                    <h3>Booking Summary</h3>
+
+                    <div class="summary-card">
+                        <div class="summary-item">
+                            <span>Selected Sport:</span>
+                            <strong id="summarySport">-</strong>
+                        </div>
+                        <div class="summary-item">
+                            <span>Session Type:</span>
+                            <strong id="summaryType">-</strong>
+                        </div>
+                        <div class="summary-item">
+                            <span>Date & Time:</span>
+                            <strong id="summaryDateTime">-</strong>
+                        </div>
+                        <div class="summary-item">
+                            <span>Duration:</span>
+                            <strong id="summaryDuration">-</strong>
+                        </div>
+                        <div class="summary-item">
+                            <span>Participants:</span>
+                            <strong id="summaryParticipants">-</strong>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-item price-summary">
+                            <span>Total Price:</span>
+                            <strong id="summaryPrice">GH₵0</strong>
+                        </div>
+                    </div>
+
+                    <h4>Pricing Guide</h4>
+                    <div class="pricing-table">
+                        <div class="pricing-row">
+                            <span>Single Session (30 min)</span>
+                            <span>GH₵25</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Single Session (1 hour)</span>
+                            <span>GH₵45</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Single Session (1.5 hours)</span>
+                            <span>GH₵60</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Single Session (2 hours)</span>
+                            <span>GH₵80</span>
+                        </div>
+                        <div class="pricing-row highlight">
+                            <span>Weekly (4 sessions/month)</span>
+                            <span>GH₵150/month</span>
+                        </div>
+                        <div class="pricing-row highlight">
+                            <span>Monthly Unlimited</span>
+                            <span>GH₵250/month</span>
+                        </div>
+                    </div>
+
+                    <h4>Important Information</h4>
+                    <div class="info-box">
+                        <p><strong>✓ Email Confirmation:</strong> You'll receive confirmation at your email</p>
+                        <p><strong>✓ Cancellation:</strong> Free cancellation up to 24 hours before</p>
+                        <p><strong>✓ Rescheduling:</strong> Change your session anytime</p>
+                        <p><strong>✓ Payment:</strong> Currently email-based; online payment coming soon</p>
+                    </div>
+
+                    <h4>How It Works</h4>
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <p>Complete this booking form</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <p>Receive email confirmation</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <p>Process payment</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <p>Attend your session</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" aria-labelledby="booking-faq-title">
+        <div class="container">
+            <h2 id="booking-faq-title">Booking FAQs</h2>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How do I make a payment?</h3>
+                    <p>Currently, payments are processed via email. You'll receive an invoice with instructions after confirmation. Online payment integration is coming soon.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I reschedule my session?</h3>
+                    <p>Yes! You can reschedule your session at least 24 hours in advance. Contact us via email or phone to make changes.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What's the cancellation policy?</h3>
+                    <p>Free cancellation up to 24 hours before your session. Cancellations within 24 hours may incur charges.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Are refunds available?</h3>
+                    <p>Yes, refunds are available for cancellations made 24+ hours in advance. No refunds for no-shows.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I bring friends?</h3>
+                    <p>Absolutely! You can book for multiple participants. Our system allows up to 20 people per session.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Do I need to register first?</h3>
+                    <p>New users can book as guests. We recommend registering for member benefits and discounts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SRC Sports Academy</h4>
+                    <p>Promoting excellence in sports and community development across the university and beyond.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="new-activities.html">New Activities</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 booking@srcsports.edu</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📍 University Sports Complex</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://twitter.com" aria-label="Twitter">𝕏</a>
+                        <a href="https://facebook.com" aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SRC Sports Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

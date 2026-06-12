@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register at SRC Sports Academy - Join our sports programs and community">
+    <title>Register - SRC Sports Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 aria-label="SRC Sports Academy">🏆 SRC Sports</h1>
+            </div>
+            
+            <button class="hamburger-menu" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="about.html" role="menuitem">About</a></li>
+                <li><a href="new-activities.html" role="menuitem">New Activities</a></li>
+                <li><a href="events.html" role="menuitem">Events</a></li>
+                <li><a href="blog.html" role="menuitem">Blog</a></li>
+                <li><a href="register.html" role="menuitem">Register</a></li>
+                <li><a href="book.html" class="cta-button" role="menuitem">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header register-page">
+        <div class="container">
+            <h1>Join SRC Sports Academy</h1>
+            <p>Register to become part of our athletic community</p>
+        </div>
+    </section>
+
+    <!-- Registration Content -->
+    <section class="registration-section" aria-labelledby="register-title">
+        <div class="container">
+            <div class="register-wrapper">
+                <!-- Form Section -->
+                <div class="register-form-section">
+                    <h2 id="register-title">Create Your Account</h2>
+                    <p class="form-subtitle">Fill in your details to get started</p>
+
+                    <form class="register-form" id="registerForm" onsubmit="handleRegistration(event)" aria-label="Registration form">
+                        <!-- Personal Information -->
+                        <fieldset>
+                            <legend>Personal Information</legend>
+
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="firstName" 
+                                    name="firstName" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="firstName-error"
+                                    class="form-input"
+                                >
+                                <span id="firstName-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="lastName" 
+                                    name="lastName" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="lastName-error"
+                                    class="form-input"
+                                >
+                                <span id="lastName-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="email-error"
+                                    class="form-input"
+                                >
+                                <span id="email-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="phone-error"
+                                    class="form-input"
+                                    placeholder="(+233) XXX-XXXX-XXX"
+                                >
+                                <span id="phone-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dob">Date of Birth *</label>
+                                <input 
+                                    type="date" 
+                                    id="dob" 
+                                    name="dob" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dob-error"
+                                    class="form-input"
+                                >
+                                <span id="dob-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="gender">Gender *</label>
+                                <select 
+                                    id="gender" 
+                                    name="gender" 
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- Contact Information -->
+                        <fieldset>
+                            <legend>Contact & Address</legend>
+
+                            <div class="form-group">
+                                <label for="address">Residential Address *</label>
+                                <input 
+                                    type="text" 
+                                    id="address" 
+                                    name="address" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="address-error"
+                                    class="form-input"
+                                >
+                                <span id="address-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="city">City/Town *</label>
+                                <input 
+                                    type="text" 
+                                    id="city" 
+                                    name="city" 
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="emergencyContact">Emergency Contact Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="emergencyContact" 
+                                    name="emergencyContact" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="emergencyContact-error"
+                                    class="form-input"
+                                >
+                                <span id="emergencyContact-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="emergencyPhone">Emergency Contact Phone *</label>
+                                <input 
+                                    type="tel" 
+                                    id="emergencyPhone" 
+                                    name="emergencyPhone" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="emergencyPhone-error"
+                                    class="form-input"
+                                >
+                                <span id="emergencyPhone-error" class="error-message" role="alert"></span>
+                            </div>
+                        </fieldset>
+
+                        <!-- Sports Selection -->
+                        <fieldset>
+                            <legend>Sports Interests (Select at least one) *</legend>
+                            <div class="sports-checkbox-grid">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="football" name="sports" value="football">
+                                    <label for="football">⚽ Football</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="rugby" name="sports" value="rugby">
+                                    <label for="rugby">🏉 Rugby</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="ballet" name="sports" value="ballet">
+                                    <label for="ballet">🎭 Ballet</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="tabletennis" name="sports" value="tabletennis">
+                                    <label for="tabletennis">🏓 Table Tennis</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="handball" name="sports" value="handball">
+                                    <label for="handball">🤾 Handball</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="gymnastics" name="sports" value="gymnastics">
+                                    <label for="gymnastics">🤸 Gymnastics</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="wrestling" name="sports" value="wrestling">
+                                    <label for="wrestling">🤼 Wrestling</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="taekwondo" name="sports" value="taekwondo">
+                                    <label for="taekwondo">🥋 Taekwondo</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="judo" name="sports" value="judo">
+                                    <label for="judo">🥊 Judo</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="volleyball" name="sports" value="volleyball">
+                                    <label for="volleyball">🏐 Volleyball</label>
+                                </div>
+                            </div>
+                            <span id="sports-error" class="error-message" role="alert"></span>
+                        </fieldset>
+
+                        <!-- Skill Level -->
+                        <fieldset>
+                            <legend>Skill Level *</legend>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="beginner" name="skillLevel" value="beginner" required>
+                                    <label for="beginner">Beginner - No prior experience</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="intermediate" name="skillLevel" value="intermediate">
+                                    <label for="intermediate">Intermediate - Some experience</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="advanced" name="skillLevel" value="advanced">
+                                    <label for="advanced">Advanced - Competitive experience</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Newsletter & Agreements -->
+                        <fieldset>
+                            <legend>Preferences & Agreements</legend>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                                <label for="newsletter">
+                                    ✅ Yes, send me newsletters and updates about SRC Sports Academy
+                                </label>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" value="yes" required aria-required="true">
+                                <label for="terms">
+                                    I agree to the terms and conditions and privacy policy *
+                                </label>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="liability" name="liability" value="yes" required aria-required="true">
+                                <label for="liability">
+                                    I acknowledge the risk waiver and liability disclaimers *
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- CAPTCHA -->
+                        <fieldset>
+                            <legend>Security Verification</legend>
+                            <div class="captcha-section" role="group" aria-label="CAPTCHA verification">
+                                <div id="captchaDisplay" class="captcha-display" role="img" aria-label="CAPTCHA puzzle"></div>
+                                <div class="captcha-input-group">
+                                    <label for="captchaAnswer">Enter the number shown above: *</label>
+                                    <input 
+                                        type="text" 
+                                        id="captchaAnswer" 
+                                        name="captchaAnswer" 
+                                        required
+                                        aria-required="true"
+                                        aria-describedby="captcha-error"
+                                        class="form-input"
+                                        placeholder="0"
+                                    >
+                                    <span id="captcha-error" class="error-message" role="alert"></span>
+                                </div>
+                                <button type="button" id="refreshCaptcha" class="secondary-btn" aria-label="Refresh CAPTCHA">🔄 New CAPTCHA</button>
+                            </div>
+                        </fieldset>
+
+                        <!-- Submit -->
+                        <div class="form-actions">
+                            <button type="submit" class="cta-primary" aria-label="Complete registration">
+                                Complete Registration
+                            </button>
+                            <button type="reset" class="secondary-btn" aria-label="Clear form">Clear Form</button>
+                        </div>
+                    </form>
+
+                    <p id="registrationMessage" class="form-message"></p>
+                </div>
+
+                <!-- Info Section -->
+                <div class="register-info-section">
+                    <h3>What's Included?</h3>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">📋</div>
+                        <h4>Member Access</h4>
+                        <p>Full access to all sports programs and facilities</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">👥</div>
+                        <h4>Community</h4>
+                        <p>Join our vibrant sports community and make friends</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">📧</div>
+                        <h4>Updates</h4>
+                        <p>Stay informed with newsletters and announcements</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎯</div>
+                        <h4>Progress Tracking</h4>
+                        <p>Monitor your athletic development and achievements</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🏆</div>
+                        <h4>Competitions</h4>
+                        <p>Participate in tournaments and events</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💰</div>
+                        <h4>Member Discounts</h4>
+                        <p>Exclusive deals on programs and merchandise</p>
+                    </div>
+
+                    <hr class="section-divider">
+
+                    <h3>Need Help?</h3>
+                    <p>Have questions about registration? Contact our team:</p>
+                    <p><strong>📧</strong> antwibright224@gmail.com</p>
+                    <p><strong>📞</strong> +233 24 875 1590</p>
+                    <p><strong>⏰</strong> Monday - Friday: 9 AM - 6 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SRC Sports Academy</h4>
+                    <p>Promoting excellence in sports and community development across the university and beyond.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 antwibright224@gmail.com</p>
+                    <p>📞 +233 24 875 1590</p>
+                    <p>📍 Pentecost University Sports Complex</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://twitter.com" aria-label="Twitter">𝕏</a>
+                        <a href="https://facebook.com" aria-label="Facebook">f</a>
+                        <a href="https://instagram.com" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SRC Sports Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
